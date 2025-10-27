@@ -1,0 +1,6 @@
+theme: https://almsaeedstudio.com/preview
+framework: codeigneiter 3.0
+
+'username' => 'c0970366_sistema',
+		'password' => 'Side2017',
+		'database' => 'c0970366_sistema',
